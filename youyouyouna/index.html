@@ -1,0 +1,840 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>呦呦呦纳斯达克_美股科技投资_纳斯达克行情解读</title>
+<meta name="description" content="呦呦呦纳斯达克，专注纳斯达克市场的深度研究品牌，提供美股科技行情解读、指数基金配置思路与全球资本市场观察，帮助投资者理性理解波动。">
+<meta name="keywords" content="呦呦呦纳斯达克,美股科技投资,纳斯达克行情解读,纳斯达克指数,科技股配置">
+<meta property="og:title" content="呦呦呦纳斯达克_美股科技投资_纳斯达克行情解读">
+<meta property="og:description" content="呦呦呦纳斯达克，专注纳斯达克市场的深度研究品牌，提供美股科技行情解读、指数基金配置思路与全球资本市场观察。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.youyouyou-nasdaq.com/">
+<style>
+:root{
+  --brand:#1f5eff;
+  --brand-2:#6b3bff;
+  --brand-soft:#e8efff;
+  --accent:#00c2a8;
+  --ink:#131a2b;
+  --ink-2:#3d4759;
+  --ink-3:#6b7488;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --line:#dde3f0;
+  --shadow:0 10px 30px rgba(24,38,78,.10);
+  --radius:16px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink-2);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:1rem;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{text-decoration:underline;}
+:focus-visible{outline:3px solid rgba(31,94,255,.45);outline-offset:2px;border-radius:6px;}
+h1,h2,h3{color:var(--ink);line-height:1.3;margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,4.4vw,2.9rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.35rem,2.6vw,2rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.28rem);}
+p{margin:0 0 1em;}
+.wrap{width:92%;max-width:var(--maxw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:.6em 1em;z-index:99;}
+.skip:focus{left:8px;top:8px;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,248,253,.88);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  min-height:64px;padding:.5rem 0;
+}
+.logo{
+  font-weight:800;font-size:1.18rem;color:var(--ink);
+  display:inline-flex;align-items:center;gap:.5rem;letter-spacing:.5px;
+  text-decoration:none;
+}
+.logo:hover{text-decoration:none;}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  box-shadow:0 0 0 4px rgba(31,94,255,.14);
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--ink);
+  cursor:pointer;
+}
+.primary-nav{margin-left:auto;}
+.primary-nav ul{
+  display:flex;gap:.15rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;
+}
+.primary-nav a{
+  display:block;padding:.5rem .78rem;border-radius:10px;
+  font-size:.95rem;color:var(--ink-2);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.primary-nav a:hover,.primary-nav a:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none;}
+.primary-nav a.active{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1000px 480px at 82% 12%,rgba(107,59,255,.16),transparent 60%),
+    radial-gradient(800px 420px at 8% 90%,rgba(0,194,168,.14),transparent 62%),
+    linear-gradient(180deg,#ffffff,var(--bg));
+  padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(2rem,5vw,3.6rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.tag-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1rem;}
+.tag{
+  font-size:.78rem;font-weight:700;letter-spacing:.4px;
+  padding:.28rem .7rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand);border:1px solid rgba(31,94,255,.2);
+}
+.hero .lead{font-size:clamp(1rem,1.5vw,1.12rem);color:var(--ink-2);max-width:44rem;}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:12px;
+  font-weight:700;font-size:.98rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px);}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 22px rgba(31,94,255,.28);}
+.btn-primary:hover{box-shadow:0 12px 28px rgba(31,94,255,.36);}
+.btn-ghost{background:#fff;color:var(--ink);border:1px solid var(--line);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);
+  background:#fff;
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.6rem;
+}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;
+}
+.stat b{display:block;font-size:clamp(1.1rem,2vw,1.45rem);color:var(--ink);letter-spacing:.3px;}
+.stat span{font-size:.82rem;color:var(--ink-3);}
+
+/* sections */
+.section{padding:clamp(2.2rem,5vw,3.8rem) 0;}
+.section-head{max-width:52rem;margin-bottom:1.6rem;}
+.section-head .eyebrow{
+  font-size:.8rem;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;
+  color:var(--brand);margin:0 0 .5rem;
+}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.35rem;box-shadow:0 2px 10px rgba(24,38,78,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:rgba(31,94,255,.35);}
+.card h3{margin-bottom:.4rem;}
+.card p{font-size:.95rem;color:var(--ink-2);margin-bottom:.6rem;}
+.meta{font-size:.8rem;color:var(--ink-3);}
+.badge{
+  display:inline-block;font-size:.74rem;font-weight:700;padding:.18rem .55rem;border-radius:6px;
+  background:rgba(0,194,168,.12);color:#0a7f6e;margin-right:.4rem;
+}
+
+/* article / news list */
+.list{display:grid;gap:1rem;}
+.article-card{
+  display:grid;grid-template-columns:220px 1fr;gap:1rem;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:box-shadow .2s,transform .2s;
+}
+.article-card:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+.article-card .thumb{width:100%;height:100%;object-fit:cover;min-height:150px;background:#eef2fb;}
+.article-card .body{padding:1.05rem 1.2rem 1.1rem 0;}
+@media (max-width:720px){
+  .article-card{grid-template-columns:1fr;}
+  .article-card .body{padding:0 1.1rem 1.1rem;}
+  .article-card .thumb{min-height:170px;}
+}
+
+/* filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:.85rem 1rem;margin-bottom:1.2rem;
+}
+.filter-bar input[type="search"]{
+  flex:1 1 220px;min-width:0;padding:.55rem .8rem;border-radius:10px;
+  border:1px solid var(--line);font-size:.95rem;color:var(--ink);background:#fbfcff;
+}
+.filter-bar input[type="search"]:focus{border-color:var(--brand);}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.38rem .85rem;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.empty-note{display:none;color:var(--ink-3);font-size:.95rem;padding:.6rem 0;}
+.empty-note.show{display:block;}
+
+/* quotes / info panels */
+.panel{
+  background:linear-gradient(135deg,#101a35,#1d2b52 55%,#2a1f5a);
+  color:#e9eefc;border-radius:22px;padding:clamp(1.5rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.panel h2,.panel h3{color:#fff;}
+.panel p{color:#c3cee8;}
+.panel .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.3);}
+.panel .btn-ghost:hover{background:#fff;color:#101a35;}
+.panel-list{list-style:none;padding:0;margin:0;display:grid;gap:.7rem;}
+.panel-list li{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);
+  border-radius:12px;padding:.7rem .9rem;font-size:.93rem;color:#dbe4fa;
+}
+.panel-list b{color:#8fb0ff;}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q .sign{font-size:1.2rem;color:var(--brand);transition:transform .2s;}
+.faq-q[aria-expanded="true"] .sign{transform:rotate(45deg);}
+.faq-a{
+  display:none;padding:0 1.15rem 1.1rem;font-size:.95rem;color:var(--ink-2);
+  border-top:1px dashed var(--line);
+}
+.faq-a.open{display:block;}
+
+/* actions */
+.actions-row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:.9rem;}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:10px;padding:.42rem .8rem;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand);}
+.act-btn.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand);}
+
+/* toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);
+  background:#101a35;color:#fff;padding:.7rem 1.1rem;border-radius:12px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s;z-index:200;
+  box-shadow:0 12px 30px rgba(16,26,53,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(16,26,53,.55);
+  display:none;align-items:center;justify-content:center;padding:1rem;z-index:210;
+}
+.modal-backdrop.show{display:flex;}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;
+  padding:1.5rem 1.5rem 1.3rem;box-shadow:0 24px 60px rgba(16,26,53,.35);
+}
+.modal h3{margin-bottom:.6rem;}
+.modal .close{
+  float:right;background:none;border:0;font-size:1.3rem;line-height:1;cursor:pointer;color:var(--ink-3);
+}
+.modal form{display:grid;gap:.7rem;margin-top:.8rem;}
+.modal input,.modal textarea{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font:inherit;font-size:.95rem;color:var(--ink);background:#fbfcff;
+}
+.modal textarea{min-height:90px;resize:vertical;}
+.modal label{font-size:.85rem;font-weight:700;color:var(--ink-2);}
+
+/* footer */
+.site-footer{
+  background:#101a35;color:#c3cee8;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;font-size:.9rem;}
+.site-footer a{color:#c3cee8;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.83rem;color:#8b98b8;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+.back-top{
+  position:fixed;right:18px;bottom:18px;z-index:80;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  font-size:1.1rem;box-shadow:0 10px 24px rgba(31,94,255,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{transform:translateY(-3px);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .panel{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .primary-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 30px rgba(24,38,78,.12);
+    display:none;padding:.6rem 4%;
+  }
+  .primary-nav.open{display:block;}
+  .primary-nav ul{flex-direction:column;gap:.2rem;}
+  .primary-nav a{padding:.7rem .8rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .section{padding:2rem 0;}
+}
+@media (max-width:480px){
+  .logo{font-size:1.02rem;}
+  .article-card .body h3{font-size:1.02rem;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"呦呦呦纳斯达克",
+  "alternateName":"呦呦呦纳斯达克研究品牌",
+  "url":"https://www.youyouyou-nasdaq.com/",
+  "description":"呦呦呦纳斯达克是专注纳斯达克市场的深度研究品牌，提供美股科技行情解读、指数基金配置思路与全球资本市场观察。",
+  "foundingDate":"2019-05-12",
+  "areaServed":"CN",
+  "knowsAbout":["纳斯达克","美股科技投资","纳斯达克行情解读","纳斯达克指数","科技股配置"],
+  "sameAs":["https://www.youyouyou-nasdaq.com/about"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"呦呦呦纳斯达克",
+  "url":"https://www.youyouyou-nasdaq.com/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.youyouyou-nasdaq.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>呦呦呦纳斯达克</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="primary-nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#views">核心观点</a></li>
+        <li><a href="#insights">行情解读</a></li>
+        <li><a href="#products">配置方案</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="tag-row">
+          <span class="tag">纳斯达克研究</span>
+          <span class="tag">美股科技投资</span>
+          <span class="tag">指数与基金</span>
+        </div>
+        <h1>呦呦呦纳斯达克：读懂科技指数的节奏与耐心</h1>
+        <p class="lead">呦呦呦纳斯达克是一个专注纳斯达克市场的深度研究品牌。我们跟踪纳斯达克综合指数与纳斯达克100指数的结构变化，拆解美股科技龙头的盈利逻辑，把抽象的行情数据翻译成可理解的判断依据。这里没有一夜暴富的承诺，只有对波动、估值与时间成本的长期观察。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#insights">查看本周行情解读</a>
+          <a class="btn btn-ghost" href="#products">了解配置思路</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>7 年</b><span>持续跟踪纳斯达克市场</span></div>
+          <div class="stat"><b>180+</b><span>深度研究笔记与复盘</span></div>
+          <div class="stat"><b>12 项</b><span>指数与行业观察维度</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80" alt="纳斯达克市场科技股行情走势的屏幕图表实拍图" loading="eager" width="1200" height="800">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="views">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Core Views</p>
+        <h2>呦呦呦纳斯达克的三个核心判断</h2>
+        <p>我们对纳斯达克的观察始终围绕三条主线：科技产业的现金流质量、指数权重结构的集中度风险，以及普通投资者参与美股科技投资时的时间与汇率成本。以下是我们长期坚持的观点框架。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="badge">主线一</span>
+          <h3>盈利兑现比故事更值得跟踪</h3>
+          <p>纳斯达克行情解读如果只看涨幅，很容易被情绪牵着走。我们更关注头部科技公司的自由现金流、研发投入强度与毛利率变化，因为真正决定指数长期重心的，是这些指标能否持续跑赢融资成本。</p>
+          <p class="meta">关键词：美股科技投资 · 现金流质量</p>
+        </article>
+        <article class="card">
+          <span class="badge">主线二</span>
+          <h3>集中度既是引擎也是隐忧</h3>
+          <p>纳斯达克100指数的前十大权重长期占据过半比重，这让指数在科技周期上行时表现亮眼，也意味着单一赛道的波动会被放大。呦呦呦纳斯达克在每期解读中都会单列集中度观察，提醒分散的必要性。</p>
+          <p class="meta">关键词：纳斯达克指数 · 权重结构</p>
+        </article>
+        <article class="card">
+          <span class="badge">主线三</span>
+          <h3>把时间成本算进收益里</h3>
+          <p>跨境投资的汇率波动、申赎费用与持仓耐心，都会实质影响最终结果。呦呦呦纳斯达克主张用三年以上的视角规划科技股配置，避免因短期回撤而频繁交易，让策略在噪音中保持稳定。</p>
+          <p class="meta">关键词：科技股配置 · 长期视角</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="insights" style="background:#eef3ff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Market Insights</p>
+        <h2>纳斯达克行情解读：近期观察与复盘</h2>
+        <p>本栏目由呦呦呦纳斯达克研究团队整理，围绕指数走势、行业轮动与情绪指标展开。你可以通过下方标签筛选主题，或输入关键词快速定位感兴趣的内容。</p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="searchInput" placeholder="搜索：指数、半导体、AI、基金、汇率…" aria-label="搜索行情解读内容">
+        <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="指数" aria-pressed="false">指数</button>
+        <button class="chip" data-tag="半导体" aria-pressed="false">半导体</button>
+        <button class="chip" data-tag="AI" aria-pressed="false">AI</button>
+        <button class="chip" data-tag="基金" aria-pressed="false">基金</button>
+        <button class="chip" data-tag="汇率" aria-pressed="false">汇率</button>
+      </div>
+      <p class="empty-note" id="emptyNote">没有匹配的内容，试着换个关键词或选择其他标签。</p>
+
+      <div class="list" id="articleList">
+        <article class="article-card" data-tags="指数,AI">
+          <img class="thumb" src="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=600&q=80" alt="纳斯达克综合指数上行阶段的交易屏幕特写" loading="lazy" width="600" height="400">
+          <div class="body">
+            <h3>纳斯达克综合指数再创新高后的三点冷静提醒</h3>
+            <p>指数上行往往伴随乐观情绪扩散。呦呦呦纳斯达克本期复盘聚焦估值分位、成交结构与龙头股贡献度，帮助读者区分趋势延续与情绪透支的边界。</p>
+            <div class="meta">2026年12月2日 · 研究团队</div>
+            <div class="actions-row">
+              <button class="act-btn like" data-count="128">👍 点赞 <span>128</span></button>
+              <button class="act-btn fav">☆ 收藏</button>
+              <button class="act-btn copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="半导体">
+          <img class="thumb" src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80" alt="半导体芯片与电路板细节，对应纳斯达克半导体行业观察" loading="lazy" width="600" height="400">
+          <div class="body">
+            <h3>半导体周期与纳斯达克行情解读的联动关系</h3>
+            <p>半导体设备与存储环节的库存变化，常常领先于指数整体表现。本期梳理行业出货周期与资本开支节奏，为科技股配置提供可验证的行业坐标。</p>
+            <div class="meta">2026年11月27日 · 行业组</div>
+            <div class="actions-row">
+              <button class="act-btn like" data-count="96">👍 点赞 <span>96</span></button>
+              <button class="act-btn fav">☆ 收藏</button>
+              <button class="act-btn copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="基金,指数">
+          <img class="thumb" src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=600&q=80" alt="指数基金定投计划的笔记本与计算器，用于纳斯达克指数基金配置" loading="lazy" width="600" height="400">
+          <div class="body">
+            <h3>纳斯达克指数基金定投：费率、跟踪误差与节奏</h3>
+            <p>选择跟踪纳斯达克指数的基金产品时，费率结构、跟踪误差与申购限额是最容易被忽略的三项。呦呦呦纳斯达克给出实用的对比清单，帮你在配置前把细节看清。</p>
+            <div class="meta">2026年11月20日 · 配置组</div>
+            <div class="actions-row">
+              <button class="act-btn like" data-count="152">👍 点赞 <span>152</span></button>
+              <button class="act-btn fav">☆ 收藏</button>
+              <button class="act-btn copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="汇率">
+          <img class="thumb" src="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=600&q=80" alt="汇率牌价与货币符号示意，说明美股科技投资的汇率成本" loading="lazy" width="600" height="400">
+          <div class="body">
+            <h3>汇率成本：美股科技投资的隐形变量</h3>
+            <p>人民币兑美元汇率在年度内的波动，可能抵消一部分指数涨幅。本期用具体情景推演说明汇率对冲与分批换汇的取舍逻辑，让科技股配置更接近真实收益。</p>
+            <div class="meta">2026年11月14日 · 宏观组</div>
+            <div class="actions-row">
+              <button class="act-btn like" data-count="74">👍 点赞 <span>74</span></button>
+              <button class="act-btn fav">☆ 收藏</button>
+              <button class="act-btn copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="AI,指数">
+          <img class="thumb" src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=600&q=80" alt="人工智能算力与数据中心的视觉图，对应纳斯达克AI板块观察" loading="lazy" width="600" height="400">
+          <div class="body">
+            <h3>AI 算力投入如何重塑纳斯达克指数权重</h3>
+            <p>算力资本开支的持续性，决定了相关科技公司在指数中的话语权。本期从订单能见度与折旧压力两个角度，拆解AI主题对纳斯达克指数的影响路径。</p>
+            <div class="meta">2026年11月8日 · 科技组</div>
+            <div class="actions-row">
+              <button class="act-btn like" data-count="183">👍 点赞 <span>183</span></button>
+              <button class="act-btn fav">☆ 收藏</button>
+              <button class="act-btn copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="products">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Allocation Ideas</p>
+        <h2>科技股配置：呦呦呦纳斯达克的三种参与方式</h2>
+        <p>不同风险承受能力与资金期限的读者，对纳斯达克市场的参与方式并不相同。以下三类思路来自我们长期回测与访谈的整理，仅供参考，不构成任何投资建议。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>核心＋卫星结构</h3>
+          <p>以跟踪纳斯达克100指数的宽基产品作为核心仓位，再以少数行业主题作为卫星仓位。这样做的好处是既保留了科技成长的弹性，又能通过行业分散降低单一赛道回撤的影响。</p>
+          <p class="meta">适合：周期较长、可承受中等波动的投资者</p>
+        </article>
+        <article class="card">
+          <h3>分批建仓的纪律</h3>
+          <p>呦呦呦纳斯达克建议把计划投入的资金拆分为多个批次，按季度或按估值分位执行。纪律的价值在于，它把择时的不确定性转换成可执行的规则，减少情绪对决策的干扰。</p>
+          <p class="meta">适合：有稳定现金流、希望平滑成本的投资者</p>
+        </article>
+        <article class="card">
+          <h3>再平衡与止盈规则</h3>
+          <p>当科技股配置比例偏离初始目标较大时，触发再平衡而非追涨杀跌。我们同时建议提前设定止盈区间，把浮盈转化为新的资金安排，让美股科技投资的过程更可控。</p>
+          <p class="meta">适合：已有一定净值积累的进阶投资者</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="panel">
+        <div>
+          <p class="eyebrow" style="color:#8fb0ff;font-size:.8rem;font-weight:800;letter-spacing:1.4px;">Weekly Watch</p>
+          <h2>每周三次的纳斯达克观察清单</h2>
+          <p>呦呦呦纳斯达克把每周的观察拆成三个固定动作：看指数结构、看行业景气、看资金与情绪。清单不追求覆盖所有信息，而是帮助你用最少的注意力抓住最关键的变化，这也是我们理解纳斯达克行情解读的基本方法。</p>
+          <a class="btn btn-ghost" href="#faq">阅读常见问答</a>
+        </div>
+        <ul class="panel-list">
+          <li><b>指数结构</b>：前十大权重变化、行业贡献度与成交额分布</li>
+          <li><b>行业景气</b>：半导体、云计算、AI算力的订单与库存信号</li>
+          <li><b>资金情绪</b>：申赎数据、波动率指标与市场分歧度</li>
+          <li><b>成本变量</b>：汇率区间、费率变化与申购限额调整</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" style="background:#eef3ff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">FAQ</p>
+        <h2>关于纳斯达克投资的常见问答</h2>
+        <p>以下问题来自读者留言与线下交流的整理，由呦呦呦纳斯达克研究团队逐条回答，点击问题即可展开。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">纳斯达克指数和纳斯达克100指数有什么区别？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">纳斯达克综合指数覆盖在纳斯达克上市的数千家公司，行业分布更广；纳斯达克100指数则选取其中市值最大的约一百家非金融公司，科技与消费龙头集中度更高。呦呦呦纳斯达克在行情解读中会分别标注两者，避免读者混淆口径。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">普通投资者参与美股科技投资，需要注意哪些成本？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">主要包括管理费与托管费、申赎或交易佣金、汇率折算成本，以及持有期内因波动带来的心理成本。呦呦呦纳斯达克建议在配置前把这几项写成清单逐条核对，尤其是汇率与费率对长期收益的累积影响。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">指数处于高位时还适合开始定投吗？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">定投的意义在于用规则平滑成本，而不是预测点位。把计划资金分批投入、按估值分位调整节奏，比一次性判断高低点更可持续。需要注意的是，纳斯达克指数的波动幅度较大，定投周期建议拉长到三年以上。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">呦呦呦纳斯达克的内容是否构成投资建议？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">本页所有内容均为市场观察与研究方法的分享，不构成任何形式的投资建议或收益承诺。市场有风险，决策需谨慎。我们鼓励读者结合自身财务状况，在充分理解产品特征后独立作出判断。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何长期跟踪纳斯达克的行业轮动？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">建议建立固定的观察清单：每周记录指数权重变化与行业贡献度，每月复盘一次库存与订单信号，每季度检查一次配置比例是否需要再平衡。呦呦呦纳斯达克的栏目内容正是围绕这套清单组织。</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">About &amp; Contact</p>
+        <h2>关于呦呦呦纳斯达克</h2>
+      </div>
+      <div class="grid-2">
+        <div>
+          <p>呦呦呦纳斯达克成立于2019年，由一群长期跟踪海外资本市场的研究员与内容编辑共同发起。我们相信，面对纳斯达克这类高波动、高成长的市场，投资者最需要的不是更快的消息，而是更清晰的分析框架与更稳定的执行纪律。</p>
+          <p>我们把研究过程公开化：每篇行情解读都附上观察维度的来源与逻辑，每份配置思路都标注适用条件与假设前提。呦呦呦纳斯达克希望成为读者在美股科技投资路上的一盏小灯，照亮结构，也照见风险。</p>
+          <p class="meta">办公地点：上海 · 深圳 · 远程协作<br>内容更新：每周一、三、五</p>
+          <div class="actions-row">
+            <button class="act-btn" id="openModal">✉ 向我们投稿</button>
+            <button class="act-btn" id="copyHome">复制本页链接</button>
+          </div>
+        </div>
+        <div class="card">
+          <h3>读者反馈通道</h3>
+          <p>如果你对本期的纳斯达克行情解读有不同看法，或希望我们补充某个行业的数据，欢迎通过投稿入口联系我们。呦呦呦纳斯达克会定期整理读者问题，在后续栏目中集中回应。</p>
+          <p>我们更愿意收到具体的问题描述，例如：某个基金产品的跟踪误差如何比较、某次指数调整对权重的影响如何测算。越具体的问题，越能推动内容质量的提升。</p>
+          <p class="meta">反馈处理周期：5 个工作日内</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>呦呦呦纳斯达克</h4>
+        <p style="font-size:.9rem;color:#a9b6d4;">专注纳斯达克市场的深度研究品牌，提供美股科技行情解读、指数基金配置思路与全球资本市场观察。</p>
+      </div>
+      <div>
+        <h4>栏目</h4>
+        <ul>
+          <li><a href="#views">核心观点</a></li>
+          <li><a href="#insights">行情解读</a></li>
+          <li><a href="#products">配置方案</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注主题</h4>
+        <ul>
+          <li><a href="#insights">纳斯达克指数</a></li>
+          <li><a href="#insights">美股科技投资</a></li>
+          <li><a href="#products">科技股配置</a></li>
+          <li><a href="#insights">纳斯达克行情解读</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>说明</h4>
+        <ul>
+          <li>内容更新：每周一、三、五</li>
+          <li>办公地点：上海 · 深圳</li>
+          <li><a href="#contact">联系我们</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 呦呦呦纳斯达克 版权所有</span>
+      <span>市场有风险，投资需谨慎 · 本站内容不构成投资建议</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="closeModal" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">投稿与反馈</h3>
+    <p style="font-size:.92rem;color:#6b7488;">欢迎分享你关心的纳斯达克话题，我们会挑选优质内容在后续栏目中回应。</p>
+    <form id="subForm">
+      <div>
+        <label for="nameInput">称呼</label>
+        <input id="nameInput" name="name" type="text" placeholder="如何称呼你" required>
+      </div>
+      <div>
+        <label for="msgInput">内容</label>
+        <textarea id="msgInput" name="msg" placeholder="例如：希望补充纳斯达克半导体行业的季度跟踪数据" required></textarea>
+      </div>
+      <button class="btn btn-primary" type="submit">提交反馈</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  primaryNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      primaryNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+      document.querySelectorAll('.primary-nav a').forEach(function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#articleList .article-card'));
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(',');
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeTag === '全部') || tags.indexOf(activeTag) > -1;
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* ---------- 点赞 / 收藏 / 复制 ---------- */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.act-btn');
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var span = btn.querySelector('span');
+      var on = btn.classList.toggle('on');
+      var now = on ? base + 1 : base;
+      btn.setAttribute('data-count', now);
+      span.textContent = now;
+      showToast(on ? '已点赞，感谢你的认可' : '已取消点赞');
+    }
+
+    if(btn.classList.contains('fav')){
+      var favOn = btn.classList.toggle('on');
+      btn.textContent = favOn ? '★ 已收藏' : '☆ 收藏';
+      showToast(favOn ? '已加入收藏' : '已取消收藏');
+    }
+
+    if(btn.classList.contains('copy')){
+      var link = window.location.href.split('#')[0] + '#insights';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('链接：' + link);
+      }
+    }
+  });
+
+  document.getElementById('copyHome').addEventListener('click', function(){
+    var link = window.location.href.split('#')[0];
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){
+        showToast('本页链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('链接：' + link);
+    }
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var ans = q.nextElementSibling;
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      ans.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* ---------- 投稿弹窗 ---------- */
+  var modal = document.getElementById('modal');
+  function openModal(){
+    modal.classList.add('show');
+    document.getElementById('nameInput').focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+  }
+  document.getElementById('openModal').addEventListener('click', openModal);
+  document.getElementById('closeModal').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal();
+    this.reset();
+    showToast('反馈已提交，感谢你的分享');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
